@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🌍 RouteOptimizer
 
 ### 🚀 *AI-Powered Multi-Modal Route Optimization System*
@@ -85,3 +86,7 @@ Unlike traditional route planners, RouteOptimizer integrates multiple transport 
 
 
 *RouteOptimizer — where AI meets sustainability for smarter, greener travel.*
+=======
+# Route-Optimization-System
+Developed an intelligent route optimization system that suggests the three most efficient travel routes between a source and destination city by minimizing cost, travel time, and carbon emissions. The system integrates roadways, railways, airways, and seaways to produce multi-modal travel plans.
+>>>>>>> 2421165955f5ce69d2dff99a7867bc93c0433744
